@@ -1,0 +1,180 @@
+.b{
+    background-image: url("background.png");
+    background-size: 85%;
+}
+.a{
+   position: absolute;
+    color: rgb(33, 250, 0);
+    font-family: "Arial";
+    font-size: 30px;
+    border: none;
+    border-radius: 50px;
+    margin-top: 70px;
+    align-items:center;
+    margin-left: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.a:hover{
+    color: rgb(253, 1, 1);
+    transition-duration: 100ms;
+  }
+
+.boy{
+ height: 200px;
+ position: absolute;
+ margin-top:362px;
+ margin-left: 100px;
+}
+
+.runboy {
+ height: 208px;
+ position: absolute;
+ margin-top:262px ;
+ margin-left: 80px;
+}
+
+
+.zombi{
+ height: 230px;
+ position: absolute;
+ margin-top:337px ;
+ margin-left:1050px ;
+ transform: scaleX(-1);
+}
+
+.runzombi{
+  height: 250px;
+ position: absolute;
+ margin-top:218px ;
+ margin-left:800px ;
+ transform: scaleX(-1);
+}
+
+
+.n2 {
+  position: absolute;
+   width: 150px;
+    height: 50px;
+    color: rgb(237, 249, 3);
+    font-family: "Arial";
+    font-size: 40px;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    border-radius: 50px;
+    margin-bottom: 10px;
+    align-items: center;
+    margin-left: 1100px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.n2:hover{
+
+    background-color: rgb(236, 253, 1);
+    color: rgb(255, 8, 8);
+    transition-duration: 100ms;
+  }
+
+.end {
+    position: absolute;
+    background-image: url("background.png");
+    background-size: 100%;
+   margin-left: 300px;
+   margin-top:45px;
+
+    border-radius: 57px;
+    font-family: "Arial";
+    font-size: 100px;
+    font-weight: bold;
+    color: rgb(255, 7, 7);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 200;
+    visibility: hidden;
+}
+
+
+.btn {
+    width: 530px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-family: "Arial";
+    font-size: 40px;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    border-radius: 50px;
+    margin-top: 5px;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn:hover {
+
+    background-color: rgb(30, 255, 0);
+    color: rgb(8, 8, 8);
+    transition-duration: 100ms;
+}
+
+.tn {
+    width: 530px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-family: "Arial";
+    font-size: 40px;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    border-radius: 50px;
+    margin-top: 5px;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tn:hover {
+
+    background-color: rgb(30, 255, 0);
+    color: rgb(8, 8, 8);
+    transition-duration: 100ms;
+}
+
+.gif{
+    position:absolute;
+height: 300px;
+position: absolute;
+margin-left: 760px;
+margin-top: 286px;
+}
+
+.a2{
+ position: absolute;
+   
+    color: rgb(54, 250, 0);
+    font-family: "Arial";
+    font-size: 30px;
+    border: none;
+    border-radius: 50px;
+    margin-top: 70px;
+    align-items:center;
+    margin-left: 950px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.a2:hover{
+    color: rgb(253, 1, 1);
+    transition-duration: 100ms;
+  }
+
+.Climb{
+    position: absolute;
+     height: 200px;
+    margin-top:290px;
+    margin-left: 1000px;
+}
+
+
+
